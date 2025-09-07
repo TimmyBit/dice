@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #000;
+    color: #fff;
+    height: 100vh;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 150px;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 2rem;
+    font-size: 2rem;
+    gap: 20px;
+}
+
+#players {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+    height: 50vh;
+}
+
+.player {
+    text-align: center;
+    border: #fff solid 5px;
+    border-radius: 20px;
+    padding: 20px 0;
+}  
+
+.player h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.player p {
+    font-size: 2rem;
+}
+
+.red {
+    background: #ff0000;
+}
+
+.blue {
+    background: #0000ff;
+}
+
+.dice {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.roll {
+    width: 50%;
+    font-size: 1.5rem;
+    padding: 5px 15px;
+    background: #000;
+    color: #fff;
+    border: 3px #fff solid;
+    border-radius: 10px; 
+}
+
+.roll:hover {
+    background: #3f3f3f;
+    cursor: pointer;
+}
+
+i {
+    font-size: 15rem;
+    margin: 10px 0;
+}
+
+.hidden {
+    display: none !important;
+}
